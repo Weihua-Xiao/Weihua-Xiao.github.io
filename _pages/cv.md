@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Download the full CV (PDF)](/files/Weihua_Xiao_CV.pdf?v=2026-11-23-2)
+[Download the full CV (PDF)](/files/Weihua_Xiao_CV.pdf?v=2026-12-23)
 
 Education and Appointments
 ======
@@ -30,6 +30,7 @@ LLM-aided EDA, RTL generation and verification, hardware security, logic synthes
 Selected Honors & Achievements
 ======
 
+- Lambda Research Grant Program ($500), 2026
 - Google Cloud Research Credits Program ($5,000) for CoEvoP&R, 2026
 - Full Membership, Sigma Xi, 2026
 - DATE Young People Programme, 2026

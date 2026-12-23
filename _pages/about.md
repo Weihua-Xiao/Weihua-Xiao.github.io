@@ -38,11 +38,12 @@ Selected Highlights
 - **[GUIDE](/guide/)**: an open, modular platform for GenAI-driven digital design education (DATE 2026).
 - **MiniTNtk**: SAT-based exact synthesis for minimizing transistor networks (ICCAD 2023).
 
-Please see my [publications](/publications/), [research overview](/research/), [service and honors](/service/), or [download my CV](/files/Weihua_Xiao_CV.pdf?v=2026-11-23-2) for more information.
+Please see my [publications](/publications/), [research overview](/research/), [service and honors](/service/), or [download my CV](/files/Weihua_Xiao_CV.pdf?v=2026-12-23) for more information.
 
 News
 ======
 
+- **2026:** EvoEDA was selected for the **Lambda Research Grant Program ($500)**.
 - **2026:** CoEvoP&R was accepted at ASP-DAC 2027.
 - **2026:** CoEvoP&R was selected for the **Google Cloud Research Credits Program ($5,000)**.
 - **2026:** TrojanLoC was accepted as a regular paper at ICCAD 2026.
