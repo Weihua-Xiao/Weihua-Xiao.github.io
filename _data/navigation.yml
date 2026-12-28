@@ -11,6 +11,9 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "EvoEDA"
+    url: /evoeda/
+
   - title: "GUIDE"
     url: /guide/
 
