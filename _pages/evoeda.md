@@ -14,6 +14,16 @@ EvoEDA explores how large language model (LLM) agents can improve electronic des
 
 [Explore EvoEDA on GitHub](https://github.com/EvoEDA)
 
+Funding & Support
+======
+
+EvoEDA and its projects have received support through two research grant programs in 2026:
+
+- **Google Cloud Research Credits Program — $5,000:** awarded to **CoEvoP&R**, EvoEDA's placement project.
+- **Lambda Research Grant Program — $500:** awarded to **EvoEDA**.
+
+We thank Google Cloud and Lambda for supporting our research.
+
 Two Complementary Research Directions
 ======
 
